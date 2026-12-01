@@ -20,8 +20,8 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.5.16",
-    "@playwright/test": "^1.65.0",
+    "@electric-sql/pglite": "0.6.1",
+    "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^22",
     "@types/qrcode": "^1.5.6",
