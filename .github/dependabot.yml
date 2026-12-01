@@ -34,6 +34,14 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "@types/node"
         versions: [">=23"]
+      # The Anthropic SDK's 1.x line sends API version 2026-10-21, which rejects
+      # `temperature` on every model. The free tier runs Claude Haiku 4.5, which
+      # still honours it, and the Tone dial, Diff mode's temperature example and
+      # the temperature explainer depend on that. Stay on 0.x (API version
+      # 2023-06-01) until the free tier moves to a model or design that doesn't
+      # need temperature; see lib/server/anthropic-stream.ts.
+      - dependency-name: "@anthropic-ai/sdk"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"
